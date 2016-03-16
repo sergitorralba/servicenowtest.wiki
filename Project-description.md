@@ -12,6 +12,9 @@ I have created a test suite for the different aspects explained in the requireme
 I have used Selenium Webdriver with C# because is the way that I am using more recently but it is easy to port them to other languages like Java.
 **The tests that I have created are not meant to be taken as a full test plan. There are many things missing. It is just to show what can I do with Selenium**
 
+## How to run
+It is a test library class. To run the test should be enough to load the project in Visual Studio, then from the menu TEST ->Run-> all tests
+
 ## Project structure
 ![Project structure](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/projectStructure.png)
 
