@@ -13,4 +13,4 @@ I have used Selenium Webdriver with C# because is the way that I am using more r
 **The tests that I have created are not meant to be taken as a full test plan. There are many things missing.**
 
 ## Project structure
-
+![Project structure](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/projectStructure.png)
