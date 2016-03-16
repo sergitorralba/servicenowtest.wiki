@@ -22,5 +22,12 @@ In the **Tools** folder you can find some functions that are not directly relate
 
 **Another consideration, no test require a previous test to be run all are self contained**
 
-## Test results
+## Tests 
 
+![Test Results](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/testResults.png)
+
+The tests are divided in different groups depending on the part that they are testing.
+There is one test failing, it is the one to register a new user.
+![Failed Test info](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/failedTest.png)
+The issue is that a assertion fails due to an error on the registration process.
+![The issue](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/16-03-16-13-12-08-79-FirefoxTests-testRegisterUser.jpg)
