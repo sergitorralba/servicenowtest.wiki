@@ -41,22 +41,23 @@ The tests are divided in different groups depending on the part that they are te
 * _testLoginWithValidCredentials_: Checks that with a valid set of credentials the user cann login
 * _testLogOut_: Checks that the when the user clicks on the logout it is really logged out
 
-### Branches (as all are self contained, all the tests create a branch to be sure that there is something to modify or delete)
-*_testAddNewBranch_: Adds a new branch (with a random name and code so it can be run as many times as wanted)
-*__testAddModifyBranch: Adds a new branch and modifies it, also asserts that searching for the old name does not provide a result on the search.
-*_testAddBranchAndDeleteBranch_: Adds a new branch and deletes it, also asserts that searching for the deleted one does not provide a result on the search.
+### Branches 
+**(as all are self contained, all the tests create a branch to be sure that there is something to modify or delete)**
+* _testAddNewBranch_: Adds a new branch (with a random name and code so it can be run as many times as wanted)
+* __testAddModifyBranch: Adds a new branch and modifies it, also asserts that searching for the old name does not provide a result on the search.
+* _testAddBranchAndDeleteBranch_: Adds a new branch and deletes it, also asserts that searching for the deleted one does not provide a result on the search.
 
-### Staff (as all are self contained, all the tests create a staff to be sure that there is something to modify or delete)
-*_testAddNewStaff_: Adds a new staff (with a random name and code so it can be run as many times as wanted)
-*_testAddModifyStaff_: Adds a new staff and modifies it, also asserts that searching for the old name does not provide a result on the search.
-*_testAddStaffAndDeleteStaff_: Adds a new staff and deletes it, also asserts that searching for the deleted one does not provide a result on the search.
+### Staff 
+**(as all are self contained, all the tests create a staff to be sure that there is something to modify or delete)**
+* _testAddNewStaff_: Adds a new staff (with a random name and code so it can be run as many times as wanted)
+* _testAddModifyStaff_: Adds a new staff and modifies it, also asserts that searching for the old name does not provide a result on the search.
+* _testAddStaffAndDeleteStaff_: Adds a new staff and deletes it, also asserts that searching for the deleted one does not provide a result on the search.
 
 ### Registration
-*_testRegisterButtonNotEnabled_: 
-*_testForgetPasswordLink_: 
-*_testRegisterUser_: 
+* _testRegisterButtonNotEnabled_: Checks if the user does not fill completely the form the register button is not enabled
+* _testForgetPasswordLink_: Checks if the link for the forget password is working properly
+* _testRegisterUser_: Checks if the registration works properly (and it's not!)
 
-There is one test failing, it is the one to register a new user.
 ![Failed Test info](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/failedTest.png)
 The issue is that a assertion fails due to an error on the registration process.
 ![The issue](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/16-03-16-13-12-08-79-FirefoxTests-testRegisterUser.jpg)
