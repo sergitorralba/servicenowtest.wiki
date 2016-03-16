@@ -16,9 +16,9 @@ I have used Selenium Webdriver with C# because is the way that I am using more r
 ![Project structure](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/projectStructure.png)
 
 I have structured the project this way:
-*In the **Pages** folder you can find the abstraction layer that page object pattern provides. That helps because any structural change will not affect the tests should only affect those files.
-*In the **Tests** folder you can find the different tests I have used a partial class so I can split the tests in different files grouping them by the part of the page that they are testing.
-*In the **Tools** folder you can find some functions that are not directly related to the pages but help on the tests like the functions that waits until the page is loaded, or a random string generator to create random names.
+* In the **Pages** folder you can find the abstraction layer that page object pattern provides. That helps because any structural change will not affect the tests should only affect those files.
+* In the **Tests** folder you can find the different tests I have used a partial class so I can split the tests in different files grouping them by the part of the page that they are testing.
+* In the **Tools** folder you can find some functions that are not directly related to the pages but help on the tests like the functions that waits until the page is loaded, or a random string generator to create random names.
 
 **Another consideration, no test require a previous test to be run all are self contained**
 
