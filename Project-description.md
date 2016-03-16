@@ -9,8 +9,8 @@ I have created a test suite for the different aspects explained in the requireme
 * Login/Logout as existing user
 * Register a new User
 
-I have used Selenium Webdriver with C# because is the way that I am using more recently but the should be aesy to port them to other languages like Java.
-**The tests that I have created are not meant to be taken as a full test plan. There are many things missing.**
+I have used Selenium Webdriver with C# because is the way that I am using more recently but it is easy to port them to other languages like Java.
+**The tests that I have created are not meant to be taken as a full test plan. There are many things missing. It is just to show what can I do with Selenium**
 
 ## Project structure
 ![Project structure](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/projectStructure.png)
