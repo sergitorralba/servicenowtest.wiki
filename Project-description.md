@@ -29,6 +29,11 @@ I have structured the project this way:
 
 ![Test Results](https://github.com/sergitorralba/servicenowtest/blob/master/Wiki%20Images/testResults.png)
 
+The tests all follow the same structure:
+* Given: Prerequisites
+* When: Action performed
+* Then: Checks and assertions
+
 The tests are divided in different groups depending on the part that they are testing.
 
 ### Welcome Page
